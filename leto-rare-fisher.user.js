@@ -1,11 +1,13 @@
 // ==UserScript==
 // @name         Leto 珍稀鱼自动钓鱼 · 惠惠版
 // @namespace    silas.leto
-// @version      0.5.0
+// @version      0.5.1
 // @description  普通鱼放跑，珍稀鱼自动收杆并续杆
 // @match        http://*/*
 // @match        https://*/*
 // @grant        none
+// @updateURL    https://raw.githubusercontent.com/Akihi0208/shared-page/main/leto-rare-fisher.user.js
+// @downloadURL  https://raw.githubusercontent.com/Akihi0208/shared-page/main/leto-rare-fisher.user.js
 // @run-at       document-idle
 // ==/UserScript==
 (()=>{'use strict';
